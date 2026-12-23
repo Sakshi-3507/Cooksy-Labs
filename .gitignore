@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+.env.*
+data/RAW_recipes.csv
+data/RAW_interactions.csv
+data/cleaned_recipes.csv
+data/recipe_features.csv
+test_gemini.py
+test_food.jpg
